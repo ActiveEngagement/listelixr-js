@@ -34,7 +34,7 @@
     "@vue-interface/eslint-config": "1.0.0-beta.4",
     "browserslist-to-esbuild": "^1.2.0",
     "commitlint": "^17.8.1",
-    "dotenv": "^16.6.1",
+    "dotenv": "^18.0.10",
     "husky": "^8.0.3",
     "typescript": "^5.9.3",
     "vite": "^7.3.1",
